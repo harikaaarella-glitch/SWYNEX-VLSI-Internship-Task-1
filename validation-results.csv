@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Output = 1,1,PASS,"Executed Python reference logic with valid binary inputs (0,1,1,1)."
+T02,Missing or empty input,Reject/flag missing input,INVALID: missing or empty input,PASS,Executed input validation with input_a missing; no default value substituted.
+T03,Constraint violation,Reject/flag non-binary input,INVALID: input must be 0 or 1,PASS,Executed input validation with input_a=2; allowed values are 0 or 1.
